@@ -375,7 +375,9 @@ function shelf(q) {
     $("cards").innerHTML =
       resources
         .filter((r) =>
-          r.slice(0, 3).join(" ").toLowerCase().includes(s.toLowerCase()),
+          ["Code", "Course", "Data", "History", "API"].includes(s)
+            ? r[0] === s
+            : r.slice(0, 3).join(" ").toLowerCase().includes(s.toLowerCase()),
         )
         .map(
           ([type, t, p, url]) =>
