@@ -3,6 +3,7 @@
 Read [README.md](README.md) and [CONTRIBUTING.md](CONTRIBUTING.md) first. Use [ARCHITECTURE.md](ARCHITECTURE.md) for implementation details and [RESEARCH_METHODOLOGY.md](RESEARCH_METHODOLOGY.md) for evidence standards.
 
 - Check the working tree and preserve unrelated edits. Keep work scoped to the requested change.
+- Follow [Licensing](LICENSING.md) when adding code, text or diagrams.
 - Preserve the static, build-free site and its project-relative paths. Keep existing hashes, paper order numbers, PMIDs, task IDs and storage keys compatible.
 - Keep the array in `data/papers.js` strict JSON. The Python scout reads the same file. Avoid editing `vendor/` unless explicitly updating the dependency and its notices.
 - Explain concepts visually before long explanations. Provide meaningful control labels, keyboard access and a mobile layout. Use synthetic examples unless a permitted source is identified.

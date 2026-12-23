@@ -4,6 +4,10 @@ Entries follow repository history. Published site changes are grouped by date.
 
 ## 2026-12-23
 
+### Licensing
+
+- Adopted MIT for original software and CC BY 4.0 for original educational content and documentation. See [Licensing](LICENSING.md) for attribution and exclusions.
+
 ### Documentation
 
 - Established contributor and maintainer workflows, AI coding guidance, architecture notes, scientific review standards and a development roadmap.

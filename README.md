@@ -58,3 +58,10 @@ Run `node check.cjs` from the repository root with Node 18+ to check the core da
 ## Credits
 
 Bibliographic metadata was assembled using PubMed and Europe PMC. Historical orientation draws on [Moses and Pachter (2022)](https://pubmed.ncbi.nlm.nih.gov/35273392/). The atlas links to the original figures. The browser runtime includes [Skulpt and its license](vendor/LICENSE).
+
+## Licensing
+
+- Original software and code examples use the [MIT License](LICENSE).
+- Original lessons, diagrams and documentation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+See the [reuse and attribution guide](LICENSING.md) for mixed files, a sample credit and third-party exclusions. Published papers, datasets and vendor libraries retain their own terms.

@@ -62,3 +62,7 @@ git push -u origin HEAD
 In the pull request, describe the learner benefit, sources, checks performed and remaining limitations. Disclose substantive AI assistance and verify its claims yourself. Credit sources and contribute only material you can share under the applicable terms.
 
 Maintainers review the diff and evidence, request changes where necessary and decide whether to merge. A merge to `main` publishes the site. See [Maintainer guide](MAINTAINERS.md) for the handoff.
+
+## Contribution terms
+
+By submitting your original work for inclusion, you agree to make its software portions available under [MIT](LICENSE) and its educational content and documentation under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Identify any third-party material separately, including its source and permissions. Read [Licensing](LICENSING.md) for examples of how these terms apply to notebooks and mixed files.
