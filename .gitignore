@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
+.env
+.venv/
+*.pdf
+*.h5ad
+*.h5
+*.svs
+*.tiff
+*.tif
+*.fastq*
+spatial-journal*.md

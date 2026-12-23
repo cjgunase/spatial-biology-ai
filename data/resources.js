@@ -1,0 +1,117 @@
+// [type, title, learning goal, URL]. Add a new row before the closing bracket.
+const resources = [
+  [
+    "Code",
+    "TLS Python notebook",
+    "Run seven plots and five levels in Colab. Uses synthetic examples and three reported counts.",
+    "https://colab.research.google.com/github/cjgunase/spatial-biology-ai/blob/main/code/tls.ipynb",
+  ],
+  [
+    "Code",
+    "Notebook download",
+    "Save the executed notebook for Jupyter. Install numpy, matplotlib and scikit-learn.",
+    "code/tls.ipynb",
+  ],
+  [
+    "Code",
+    "Literature scout",
+    "Fetch matching abstract passages from Europe PMC. Download the project to include the paper library.",
+    "https://github.com/cjgunase/spatial-biology-ai/blob/main/code/spatial_scout.py",
+  ],
+  [
+    "Course",
+    "Python fundamentals",
+    "Variables, lists, loops and functions. Start with the introductory examples.",
+    "https://docs.python.org/3/tutorial/",
+  ],
+  [
+    "Course",
+    "NumPy for beginners",
+    "Arrays, shapes, indexing and numeric operations.",
+    "https://numpy.org/doc/stable/user/absolute_beginners.html",
+  ],
+  [
+    "Course",
+    "pandas table skills",
+    "Learn to select columns, merge tables and handle missing values.",
+    "https://pandas.pydata.org/docs/getting_started/intro_tutorials/",
+  ],
+  [
+    "Course",
+    "scikit-learn",
+    "Practice model fitting, validation and preprocessing.",
+    "https://scikit-learn.org/stable/getting_started.html",
+  ],
+  [
+    "Course",
+    "PyTorch basics",
+    "Train a classifier from tensors through optimization.",
+    "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+  ],
+  [
+    "Course",
+    "PyTorch Geometric",
+    "Represent graph edges and node features as tensors.",
+    "https://pytorch-geometric.readthedocs.io/en/latest/get_started/introduction.html",
+  ],
+  [
+    "Course",
+    "Spatial data in AnnData",
+    "Connect observations, variables and multidimensional annotations.",
+    "https://anndata.readthedocs.io/en/stable/tutorials/notebooks/getting-started.html",
+  ],
+  [
+    "Course",
+    "Scanpy tutorials",
+    "Learn preprocessing and cell annotations for single-cell and spatial analysis.",
+    "https://scanpy.readthedocs.io/en/stable/tutorials/index.html",
+  ],
+  [
+    "Course",
+    "Squidpy spatial analysis",
+    "Explore spatial graphs, neighborhood statistics and imaging examples.",
+    "https://squidpy.readthedocs.io/en/stable/",
+  ],
+  [
+    "Course",
+    "SpatialData",
+    "Understand how points, shapes, images and tables align.",
+    "https://spatialdata.scverse.org/en/stable/",
+  ],
+  [
+    "Data",
+    "10x Genomics · breast tumor",
+    "Inspect a spatial gene expression dataset. Read its license and sample metadata before using.",
+    "https://www.10xgenomics.com/datasets/human-breast-cancer-block-a-section-1-1-standard-1-0-0",
+  ],
+  [
+    "Data",
+    "Pan-cancer TLS atlas",
+    "Explore the authors’ atlas and their evidence for TLS composition.",
+    "https://pcsa.stomics.io/",
+  ],
+  [
+    "Data",
+    "CELLxGENE Discover",
+    "Find single-cell reference data. Check tissue, species and study design.",
+    "https://cellxgene.cziscience.com/",
+  ],
+  [
+    "History",
+    "Museum of Spatial Transcriptomics",
+    "Follow the prehistory of in situ molecular measurements.",
+    "https://pachterlab.github.io/LP_2021/prequel.html",
+  ],
+  [
+    "API",
+    "Europe PMC literature API",
+    "Look up article metadata and available abstracts by identifier.",
+    "https://europepmc.org/RestfulWebService",
+  ],
+  [
+    "Code",
+    "Complete project ZIP",
+    "Download all code, notebook, papers metadata and local visualizations.",
+    "https://github.com/cjgunase/spatial-biology-ai/archive/refs/heads/main.zip",
+  ],
+];

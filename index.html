@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Spatial Biology AI • Learning Atlas</title>
+    <meta
+      name="description"
+      content="Follow a visual path from immune cells to spatial data, machine learning and a citation-grounded research assistant."
+    />
+    <link rel="stylesheet" href="lab.css" />
+    <link rel="stylesheet" href="atlas.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#map"
+        ><svg viewBox="0 0 44 44" width="40" height="40" aria-hidden="true">
+          <path
+            d="M8 20L18 6L35 13L33 33L14 37Z M8 20L33 33L18 6M8 20L35 13"
+            stroke="#90dfc7"
+            fill="none"
+          />
+          <g fill="#8be7c7">
+            <circle cx="8" cy="20" r="5" />
+            <circle cx="18" cy="6" r="4" />
+            <circle cx="33" cy="33" r="6" />
+            <circle cx="14" cy="37" r="4" />
+          </g>
+          <circle fill="#ffca72" cx="35" cy="13" r="6" /></svg
+        >Spatial Biology AI</a
+      >
+      <div id="menu" class="row"></div>
+    </header>
+    <main>
+      <div id="outlet"></div>
+      <div id="course" hidden>
+        <div class="row spread">
+          <span id="progress"></span
+          ><button onclick="gloss.showModal()">Glossary</button>
+        </div>
+        <nav id="levels"></nav>
+        <div id="head"></div>
+        <div class="row tabs" id="tabs"></div>
+        <section id="body"></section>
+        <div class="row" id="next"></div>
+        <div id="returnPath" class="row" style="margin-top: 16px"></div>
+        <div class="note muted">
+          Case study ·
+          <a
+            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13656019/"
+            target="_blank"
+            rel="noopener"
+            >Cho et al. (2026)</a
+          >. Page references follow the NIH manuscript. All lab simulations are
+          illustrative. <span id="save"></span>
+          <button onclick="resetAll()">Reset lab</button>
+        </div>
+      </div>
+      <footer>
+        <div class="row spread">
+          <span
+            >Spatial Biology AI　 /　 Educational use · No patient advice</span
+          >
+          <div class="row">
+            <a href="#journal">My journal</a> ·
+            <a
+              href="https://github.com/cjgunase/spatial-biology-ai#readme"
+              target="_blank"
+              rel="noopener"
+              >Contribute on GitHub ↗</a
+            >
+          </div>
+        </div>
+        <div id="warning" role="alert"></div>
+      </footer>
+    </main>
+    <dialog id="gloss">
+      <button onclick="gloss.close()">Close</button>
+      <h2>Words to know</h2>
+      <div id="terms"></div>
+    </dialog>
+    <script src="vendor/skulpt.min.js"></script>
+    <script src="vendor/skulpt-stdlib.js"></script>
+    <script src="data/papers.js"></script>
+    <script src="data/path.js"></script>
+    <script src="data/resources.js"></script>
+    <script src="js/lab.js"></script>
+    <script src="js/atlas.js"></script>
+  </body>
+</html>
