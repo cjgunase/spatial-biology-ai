@@ -4,6 +4,19 @@
 
 A beginner-friendly learning path for building a spatial biology research assistant. The running case study is [Cho et al., Science (2026)](https://doi.org/10.1126/science.adz2742). Visuals and numerical exercises use synthetic data unless labeled with published counts. This project is educational. It does not provide clinical recommendations or reproduce the study's trained models.
 
+## Project handbook
+
+| I want to… | Start here |
+| --- | --- |
+| Suggest a paper, fix a bug or submit code | [Contributing](CONTRIBUTING.md) · [Open an issue](https://github.com/cjgunase/spatial-biology-ai/issues/new/choose) |
+| Review a claim or assess an AI answer | [Research methodology](RESEARCH_METHODOLOGY.md) |
+| Understand the site, storage and Python tools | [Architecture](ARCHITECTURE.md) |
+| Maintain, deploy or recover the site | [Maintainer handoff](MAINTAINERS.md) |
+| Work with an AI coding assistant | [Agent instructions](AGENTS.md) |
+| Find planned work or shipped changes | [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) |
+| Understand community expectations | [Code of conduct](CODE_OF_CONDUCT.md) |
+| Report a sensitive problem | [Security and privacy](SECURITY.md) |
+
 ## Follow the path
 
 | Stage | Practice | Milestone |
@@ -38,20 +51,9 @@ Python 3.9+ with internet access is sufficient. The scout ranks the local paper 
 
 ## Add material
 
-1. Open [Resources](https://cjgunase.github.io/spatial-biology-ai/#resources) and expand **Prepare a paper, dataset, code or tutorial entry**. Generate an entry and copy it. The form prepares text locally. It does not write to GitHub.
-2. Use the edit link in the form. Paste before the final closing square bracket. Keep exactly one comma between entries. For a paper, retain valid JSON inside the array, with double quotes and no trailing comma after the last object. The scout reads this same array.
-3. Check the preview locally, run `node check.cjs` with Node 18+ if available, and commit to main or propose a pull request. GitHub Pages publishes the root of main.
+Use the entry form in [Resources](https://cjgunase.github.io/spatial-biology-ai/#resources) to prepare a paper, dataset, course or code link. Follow the [contribution guide](CONTRIBUTING.md) to submit it. The form does not publish anything automatically.
 
-| File | What to change |
-| --- | --- |
-| [data/papers.js](data/papers.js) | Publication metadata, track, difficulty 1–5, reading activity and self-check. Preserve existing order IDs and PMIDs. |
-| [data/resources.js](data/resources.js) | Resource rows with type, title, learning goal and HTTPS link. Include dataset license, accession, units and applicable restrictions in the description or linked record. |
-| [data/path.js](data/path.js) | Projects, task links and explanations. Keep task IDs stable so existing checkmarks still work. |
-| [code](code) | Small scripts and reproducible notebooks with dependencies, sources, seeds and expected output. |
-| [js/atlas.js](js/atlas.js) | Navigation, journal, AI demos, library and research desk. |
-| [js/lab.js](js/lab.js) | TLS case study, simulations, quizzes and browser Python. |
-
-Use original summaries, verify identifiers and link to authorized copies. Third-party publications and datasets retain their own terms. Avoid committing credentials, identifiable records, private notes and restricted files. Check notebook outputs for sensitive content. For a fork, update the repository and Pages links in the resource list, README and interface.
+Run `node check.cjs` from the repository root with Node 18+ to check the core data files and references. Review live links and scientific evidence separately.
 
 ## Credits
 
